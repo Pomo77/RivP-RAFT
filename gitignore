@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+*.so
+
+# virtual environments
+.venv/
+venv/
+env/
+
+# editors, notebooks, OS
+.vscode/
+.idea/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+
+# data and outputs (not part of the repository)
+datasets/
+data/
+results/
+checkpoints/
+runs/
+*.log
+
+# videos and large depth-model weights (download them as described in the README)
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.pt
+
+# secrets
+.env

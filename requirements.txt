@@ -1,0 +1,24 @@
+# RivP-RAFT requirements. Tested with Python 3.10.
+# For GPU training / dataset generation install a CUDA build of torch and torchvision from
+# https://pytorch.org first (matching your GPU and driver), then run: pip install -r requirements.txt
+
+# deep learning
+torch==2.11.0
+torchvision==0.26.0
+
+# numerics, images, tables, plots
+numpy==2.5.5
+scipy==1.16.3
+opencv-python==4.14.0.96
+Pillow==12.0.0
+matplotlib==3.10.0
+pandas==2.3.3
+openpyxl==3.1.5          # Excel output
+permetrics==2.1.0        # error metrics (R2s)
+
+# dataset generation (DatasetGeneration/DataGeneration.py)
+tqdm==4.67.3
+imageio==2.38.1
+# DPT and softmax splatting additionally need (use the versions of your GPU machine):
+# timm==1.0.30
+# cupy-cuda11x           # pick the CuPy build that matches your CUDA version
